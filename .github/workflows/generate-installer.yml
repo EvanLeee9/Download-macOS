@@ -33,7 +33,7 @@ env:
 jobs:
   build:
     runs-on: macos-latest
-    if: github.repository == 'Comp-Labs/Download-macOS'
+    # repo guard removed (template copy)
     steps:
       - uses: actions/checkout@v4
       
